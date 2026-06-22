@@ -1,0 +1,335 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>福建金融类项目机会清单（2026-06-22）</title>
+  <style>
+    :root {
+      --main: #2f5f8f;
+      --soft: #e8f1f8;
+      --ink: #172033;
+      --muted: #667085;
+      --line: #d8dee8;
+      --paper: #ffffff;
+      --wash: #e9eef5;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--wash);
+      color: var(--ink);
+      font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", Arial, sans-serif;
+    }
+    .page {
+      width: min(1242px, 100%);
+      min-height: 1720px;
+      margin: 0 auto;
+      background: #fff;
+    }
+    .topbar {
+      background: var(--main);
+      color: #fff;
+      padding: 38px 54px 30px;
+      display: grid;
+      grid-template-columns: minmax(0, 1.35fr) minmax(260px, .65fr);
+      gap: 28px;
+      align-items: end;
+    }
+    h1 {
+      margin: 0;
+      font-size: clamp(38px, 5vw, 58px);
+      line-height: 1.08;
+      letter-spacing: 0;
+    }
+    .subtitle {
+      margin-top: 16px;
+      color: #d8e3f3;
+      font-size: 22px;
+      line-height: 1.5;
+    }
+    .source {
+      text-align: right;
+      color: #d8e3f3;
+      font-size: 18px;
+      line-height: 1.55;
+    }
+    .source strong {
+      display: block;
+      color: #fff;
+      font-size: 28px;
+      margin-bottom: 4px;
+    }
+    .content {
+      padding: 22px 42px 34px;
+    }
+    .kpis {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 12px;
+      margin-bottom: 16px;
+    }
+    .kpi {
+      min-height: 96px;
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      background: var(--soft);
+      padding: 16px;
+    }
+    .num {
+      font-size: 28px;
+      line-height: 1.1;
+      font-weight: 800;
+      color: var(--main);
+      overflow-wrap: anywhere;
+    }
+    .label {
+      margin-top: 8px;
+      color: var(--muted);
+      font-size: 15px;
+      line-height: 1.45;
+    }
+    .section {
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      padding: 22px 24px;
+      margin-top: 14px;
+      background: var(--paper);
+    }
+    .section h2 {
+      margin: 0 0 14px;
+      font-size: 26px;
+      line-height: 1.2;
+      color: var(--main);
+    }
+    .case-section {
+      padding: 22px 0 0;
+      overflow: hidden;
+    }
+    .case-section h2 {
+      padding: 0 24px;
+    }
+    .case-table-wrap {
+      width: 100%;
+      overflow-x: auto;
+      border-top: 1px solid var(--line);
+    }
+    .case-table {
+      width: 100%;
+      min-width: 1060px;
+      border-collapse: collapse;
+      font-size: 14px;
+      line-height: 1.45;
+    }
+    .case-table th {
+      background: var(--main);
+      color: #fff;
+      text-align: left;
+      padding: 12px 14px;
+      font-size: 13px;
+      font-weight: 800;
+      white-space: nowrap;
+    }
+    .case-table td {
+      padding: 13px 14px;
+      border-bottom: 1px solid var(--line);
+      vertical-align: top;
+      color: #344054;
+    }
+    .date-cell {
+      white-space: nowrap;
+      color: var(--main);
+      font-weight: 800;
+    }
+    .company-cell strong {
+      display: block;
+      color: #172033;
+    }
+    .company-cell span {
+      display: block;
+      margin-top: 3px;
+      color: var(--muted);
+      font-size: 12px;
+    }
+    .case-title {
+      min-width: 280px;
+      font-weight: 700;
+      color: #172033;
+    }
+    .case-keywords {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 5px;
+      min-width: 130px;
+    }
+    .keyword-chip {
+      display: inline-flex;
+      align-items: center;
+      min-height: 24px;
+      padding: 3px 7px;
+      border-radius: 6px;
+      background: var(--soft);
+      color: var(--main);
+      font-size: 12px;
+      font-weight: 800;
+      white-space: nowrap;
+    }
+    .case-link {
+      display: inline-flex;
+      align-items: center;
+      min-height: 30px;
+      padding: 6px 9px;
+      border-radius: 6px;
+      background: var(--main);
+      color: #fff;
+      text-decoration: none;
+      font-size: 13px;
+      font-weight: 800;
+      white-space: nowrap;
+    }
+    .case-empty {
+      color: var(--muted);
+      white-space: nowrap;
+    }
+    ul {
+      margin: 0;
+      padding-left: 22px;
+      color: #344054;
+      font-size: 18px;
+      line-height: 1.75;
+    }
+    li + li { margin-top: 8px; }
+    .footer {
+      margin-top: 18px;
+      border-top: 1px solid var(--line);
+      padding-top: 18px;
+      color: var(--muted);
+      font-size: 15px;
+      line-height: 1.7;
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) auto;
+      gap: 20px;
+      align-items: center;
+    }
+    .links {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: flex-end;
+      gap: 8px;
+    }
+    .links a {
+      min-height: 36px;
+      padding: 9px 12px;
+      border: 1px solid var(--line);
+      border-radius: 6px;
+      color: var(--main);
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 14px;
+    }
+    @media (max-width: 760px) {
+      .topbar {
+        grid-template-columns: 1fr;
+        padding: 28px 24px 24px;
+      }
+      .source { text-align: left; }
+      .content { padding: 18px 16px 26px; }
+      .kpis { grid-template-columns: 1fr; }
+      .footer { grid-template-columns: 1fr; }
+      .links { justify-content: flex-start; }
+      ul { font-size: 16px; }
+      .case-section h2 { padding: 0 16px; }
+    }
+  </style>
+</head>
+<body>
+  <article class="page">
+    <header class="topbar">
+      <div>
+        <h1>福建金融类项目机会观察</h1>
+        <div class="subtitle">观察窗口：2026-06-21 至 2026-06-22。本期从 2026-06-21 至 2026-06-22 复核福建上市公司公告 14 条，未发现可确认新增的金融项目主表事项；日报保留检索范围、排除口径和下一步跟踪项，避免空白页。</div>
+      </div>
+      <div class="source">
+        <strong>2026年6月22日</strong>
+        金融招投标<br>
+        福建资本市场日报库
+      </div>
+    </header>
+    <main class="content">
+      <section class="kpis" aria-label="核心指标">
+        
+        <div class="kpi">
+          <div class="num">0条</div>
+          <div class="label">从福建上市公司公告中筛出的候选线索</div>
+        </div>
+        
+
+        <div class="kpi">
+          <div class="num">0家</div>
+          <div class="label">涉及福建上市公司家数</div>
+        </div>
+        
+
+        <div class="kpi">
+          <div class="num">16个</div>
+          <div class="label">关键词池规模</div>
+        </div>
+        
+
+        <div class="kpi">
+          <div class="num">CNINFO</div>
+          <div class="label">来源为巨潮资讯公告标题、附件链接和待复核主表</div>
+        </div>
+        
+      </section>
+      
+      
+        <section class="section">
+          <h2>今日结论</h2>
+          <ul>
+            <li>本期从 2026-06-21 至 2026-06-22 复核福建上市公司公告 14 条，未发现可确认新增的金融项目主表事项；日报保留检索范围、排除口径和下一步跟踪项，避免空白页。</li>
+          </ul>
+        </section>
+        
+
+        <section class="section">
+          <h2>公告线索</h2>
+          <ul>
+            <li>本期未确认可纳入主表的金融项目新增事项，重点保留复核范围、排除项和后续跟踪。</li>
+          </ul>
+        </section>
+        
+
+        <section class="section">
+          <h2>检索与复核范围</h2>
+          <ul>
+            <li>公告窗口：2026-06-21 至 2026-06-22；CNINFO 公告样本 14 条，覆盖公司池 140 家。</li><li>关键词池：中标、招标、投标、采购、项目、承销、主承销、债券、融资券、短期融资券、超短期融资券、公司债、可转债、募集资金、授信、贷款。</li><li>关键词命中：无命中。</li><li>来源路径：v1/福建省金融招投标项目v1/data/cninfo-fujian-finance-opportunities-2026-06-22.json。</li>
+          </ul>
+        </section>
+        
+
+        <section class="section">
+          <h2>后续跟踪</h2>
+          <ul>
+            <li>继续关注福建省公共资源交易、政府采购、招标投标平台中与债券承销、财务顾问、ABS、受托管理人和投顾服务相关的项目。</li><li>对 CNINFO 中的债券、授信、募集资金、可转债事项，区分存量融资披露、发行结果和新增可投项目，避免把结果公告误判为招标机会。</li><li>若公告正文明确证券公司、证券期货经营机构、主承销商、财务顾问或联合体资格，再纳入项目主表并补充报名截止、预算金额和采购人。</li>
+          </ul>
+        </section>
+        
+
+        <section class="section">
+          <h2>未纳入事项</h2>
+          <ul>
+            <li>未发现需要剔除的近似项目；当前口径仍需接入福建公共资源交易、政府采购和招投标平台进行项目级复核。</li>
+          </ul>
+        </section>
+        
+      <div class="footer">
+        <div>内容来自公开信息整理，仅供交流参考，不构成投资建议。</div>
+        <div class="links"><a href="../../福建省金融招投标项目v1/outputs/fujian-finance-tender-projects-2026-06-22-publish.html">HTML</a>
+<a href="../../福建省金融招投标项目v1/outputs/fujian-finance-tender-projects-2026-06-22.md">Markdown</a>
+<a href="../../福建省金融招投标项目v1/outputs/fujian-finance-tender-projects-2026-06-22.png">PNG</a></div>
+      </div>
+    </main>
+  </article>
+</body>
+</html>

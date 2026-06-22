@@ -1,0 +1,327 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>福建上市公司公告早报｜2026年6月18日</title>
+  <style>
+    :root {
+      --main: #16324f;
+      --soft: #eaf2ff;
+      --ink: #172033;
+      --muted: #667085;
+      --line: #d8dee8;
+      --paper: #ffffff;
+      --wash: #e9eef5;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--wash);
+      color: var(--ink);
+      font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", Arial, sans-serif;
+    }
+    .page {
+      width: min(1242px, 100%);
+      min-height: 1720px;
+      margin: 0 auto;
+      background: #fff;
+    }
+    .topbar {
+      background: var(--main);
+      color: #fff;
+      padding: 38px 54px 30px;
+      display: grid;
+      grid-template-columns: minmax(0, 1.35fr) minmax(260px, .65fr);
+      gap: 28px;
+      align-items: end;
+    }
+    h1 {
+      margin: 0;
+      font-size: clamp(38px, 5vw, 58px);
+      line-height: 1.08;
+      letter-spacing: 0;
+    }
+    .subtitle {
+      margin-top: 16px;
+      color: #d8e3f3;
+      font-size: 22px;
+      line-height: 1.5;
+    }
+    .source {
+      text-align: right;
+      color: #d8e3f3;
+      font-size: 18px;
+      line-height: 1.55;
+    }
+    .source strong {
+      display: block;
+      color: #fff;
+      font-size: 28px;
+      margin-bottom: 4px;
+    }
+    .content {
+      padding: 22px 42px 34px;
+    }
+    .kpis {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 12px;
+      margin-bottom: 16px;
+    }
+    .kpi {
+      min-height: 96px;
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      background: var(--soft);
+      padding: 16px;
+    }
+    .num {
+      font-size: 28px;
+      line-height: 1.1;
+      font-weight: 800;
+      color: var(--main);
+      overflow-wrap: anywhere;
+    }
+    .label {
+      margin-top: 8px;
+      color: var(--muted);
+      font-size: 15px;
+      line-height: 1.45;
+    }
+    .section {
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      padding: 22px 24px;
+      margin-top: 14px;
+      background: var(--paper);
+    }
+    .section h2 {
+      margin: 0 0 14px;
+      font-size: 26px;
+      line-height: 1.2;
+      color: var(--main);
+    }
+    .case-section {
+      padding: 22px 0 0;
+      overflow: hidden;
+    }
+    .case-section h2 {
+      padding: 0 24px;
+    }
+    .case-table-wrap {
+      width: 100%;
+      overflow-x: auto;
+      border-top: 1px solid var(--line);
+    }
+    .case-table {
+      width: 100%;
+      min-width: 1060px;
+      border-collapse: collapse;
+      font-size: 14px;
+      line-height: 1.45;
+    }
+    .case-table th {
+      background: var(--main);
+      color: #fff;
+      text-align: left;
+      padding: 12px 14px;
+      font-size: 13px;
+      font-weight: 800;
+      white-space: nowrap;
+    }
+    .case-table td {
+      padding: 13px 14px;
+      border-bottom: 1px solid var(--line);
+      vertical-align: top;
+      color: #344054;
+    }
+    .date-cell {
+      white-space: nowrap;
+      color: var(--main);
+      font-weight: 800;
+    }
+    .company-cell strong {
+      display: block;
+      color: #172033;
+    }
+    .company-cell span {
+      display: block;
+      margin-top: 3px;
+      color: var(--muted);
+      font-size: 12px;
+    }
+    .case-title {
+      min-width: 280px;
+      font-weight: 700;
+      color: #172033;
+    }
+    .case-keywords {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 5px;
+      min-width: 130px;
+    }
+    .keyword-chip {
+      display: inline-flex;
+      align-items: center;
+      min-height: 24px;
+      padding: 3px 7px;
+      border-radius: 6px;
+      background: var(--soft);
+      color: var(--main);
+      font-size: 12px;
+      font-weight: 800;
+      white-space: nowrap;
+    }
+    .case-link {
+      display: inline-flex;
+      align-items: center;
+      min-height: 30px;
+      padding: 6px 9px;
+      border-radius: 6px;
+      background: var(--main);
+      color: #fff;
+      text-decoration: none;
+      font-size: 13px;
+      font-weight: 800;
+      white-space: nowrap;
+    }
+    .case-empty {
+      color: var(--muted);
+      white-space: nowrap;
+    }
+    ul {
+      margin: 0;
+      padding-left: 22px;
+      color: #344054;
+      font-size: 18px;
+      line-height: 1.75;
+    }
+    li + li { margin-top: 8px; }
+    .footer {
+      margin-top: 18px;
+      border-top: 1px solid var(--line);
+      padding-top: 18px;
+      color: var(--muted);
+      font-size: 15px;
+      line-height: 1.7;
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) auto;
+      gap: 20px;
+      align-items: center;
+    }
+    .links {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: flex-end;
+      gap: 8px;
+    }
+    .links a {
+      min-height: 36px;
+      padding: 9px 12px;
+      border: 1px solid var(--line);
+      border-radius: 6px;
+      color: var(--main);
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 14px;
+    }
+    @media (max-width: 760px) {
+      .topbar {
+        grid-template-columns: 1fr;
+        padding: 28px 24px 24px;
+      }
+      .source { text-align: left; }
+      .content { padding: 18px 16px 26px; }
+      .kpis { grid-template-columns: 1fr; }
+      .footer { grid-template-columns: 1fr; }
+      .links { justify-content: flex-start; }
+      ul { font-size: 16px; }
+      .case-section h2 { padding: 0 16px; }
+    }
+  </style>
+</head>
+<body>
+  <article class="page">
+    <header class="topbar">
+      <div>
+        <h1>福建上市公司公告早报</h1>
+        <div class="subtitle">统计窗口：2026-06-17 至 2026-06-18。CNINFO 逐公司检索覆盖 140 家福建上市公司，取得 63 条公告、31 家公司有披露，接口错误 0 条；PDF 原文已下载 63 份，抽取文本 60 份，正式图使用 curated JSON 精读结构化数据生成。</div>
+      </div>
+      <div class="source">
+        <strong>2026年6月18日</strong>
+        上市公司公告<br>
+        福建资本市场日报库
+      </div>
+    </header>
+    <main class="content">
+      <section class="kpis" aria-label="核心指标">
+        
+        <div class="kpi">
+          <div class="num">63条</div>
+          <div class="label">CNINFO 逐公司检索公告，覆盖公司池 140 家</div>
+        </div>
+        
+
+        <div class="kpi">
+          <div class="num">31家</div>
+          <div class="label">本窗口发布公告的福建上市公司家数</div>
+        </div>
+        
+
+        <div class="kpi">
+          <div class="num">10条</div>
+          <div class="label">PDF精读优先事项或关键词筛出的高价值公告</div>
+        </div>
+        
+
+        <div class="kpi">
+          <div class="num">60份</div>
+          <div class="label">PDF 文本抽取数量；接口错误 0 条</div>
+        </div>
+        
+      </section>
+      
+      
+        <section class="section">
+          <h2>高价值精读结论</h2>
+          <ul>
+            <li>瑞达期货：关于全资子公司为全资子公司向银行申请综合授信额度提供担保的进展公告（关注：担保授信，关键数字：8,000万元、90,000万元、120,080万元、39,603.02万元、14亿元）； 一、担保情况概述 瑞达期货股份有限公司（以下简称“公司”）于 2026 年 1 月 20 日召开了第 五届董事会第十一次会议，审议通过了《关于 2026 年度向银行申请综合授信额 度并提供担保暨关联交易的议案》。</li><li>吉宏股份：关于为控股子公司提供担保的进展公告（关注：担保授信，关键数字：8,000万元、8,238.10万元、7,414.20万元、823.80万元、5,000万元）； 一、担保情况概述 1、厦门吉宏科技股份有限公司（以下简称“公司”）分别于2026年3月31日、 2026年4月29日召开第六届董事会第三次会议和2025年年度股东会，审议通过《关 于2026年为控股子公司融资及履约提供担保额度预计的议案》，同意公司及部分 控股子公司根据实际经营...</li><li>厦门信达：厦门信达股份有限公司对外担保进展公告（关注：担保授信，关键数字：3,600万元、3,000万元、1,000万元、800万元、20,000万元）； 近日，厦门信达股份有限公司（以下简称“厦门信达”“公司”）接到通知， 公司已签订以下 14 项担保合同： 1、公司已与中国农业银行股份有限公司厦门湖里支行签订《最高额保证合 同》，为全资子公司厦门信达物联科技有限公司（以下简称“信达物联”）向中 国农业银行股份有限公司厦门湖里支...</li><li>盛屯矿业：盛屯矿业集团股份有限公司关于担保进展的公告（关注：担保授信，关键数字：4,000万元、16,000万元、13,500万元、130,987.72万元、66,160.52万元）； 重要提示： ●被担保人：四川盛屯锌锗科技有限公司（以下简称“盛屯锌锗”）、汉源盛 屯锌锗科技有限公司（以下简称“汉源盛屯锌锗”）、科立鑫(珠海)新能源有限公 司（以下简称“科立鑫(珠海)”）。</li><li>特宝生物：特宝生物：关于以集中竞价交易方式回购公司股份比例达到2%暨回购进展的公告（关注：回购增减持，关键数字：30,000万元、50,000万元、31,614.03万元、10,000万元、20,000万元）； 重要内容提示： 回购方案首次披露日 2026/5/12，由公司董事会提议 回购方案实施期限 2026 年 5 月 12 日~2027 年 5 月 11 日 预计回购金额 30,000万元~50,000万元 □减少注册资本 用于员工持股计划或股权激励 回购用途 用于转换公司可转债...</li><li>赛特新材：赛特新材：关于公司控股股东、实际控制人、董事长提议回购公司股份的公告（关注：回购增减持，关键数字：5,000.00万元、10,000.00万元、47元、150%、47元/股）； 福建赛特新材股份有限公司（以下“简称”公司）董事会于 2026 年 6 月 15 日收到公司控股股东、实际控制人、董事长汪坤明先生《关于提议福建赛特新材 股份有限公司回购公司股份的函》。</li><li>赛特新材：赛特新材：关于以集中竞价交易方式回购公司股份的预案（关注：回购增减持，关键数字：5,000万元、10,000万元、209,116.98万元、114,547.61万元、88,628.29万元）； 重要内容提示： ● 回购股份金额：不低于人民币 5,000 万元（含本数），不超过人民币 10,000 万元（含本数）。</li><li>龙净环保：关于股份回购实施结果暨股份变动的公告（关注：回购增减持，关键数字：7,000万元、10,000万元、9,999.9731万元、10,999.9835万元、20.00元）； 重要内容提示： 回购方案首次披露日 2026/6/9 回购方案实施期限 2026 年 6 月 9 日~2026 年 12 月 8 日 预计回购金额 7,000万元~10,000万元 回购价格上限 20.00元/股 □减少注册资本 用于员工持股计划或股权激励 回购用途 □用于转换...</li><li>学大教育：关于回购注销2023年限制性股票激励计划部分限制性股票的公告（关注：回购增减持、治理激励，关键数字：14.91元、14.47元、1,770,876.00元、12.04万股、16.47万股）； 学大（厦门）教育科技集团股份有限公司（以下简称“公司”）于 2026 年 6 月 16 日召开第十一届董事会第七次会议,审议通过《关于回购注销 2023 年限制 性股票激励计划部分限制性股票的议案》，根据《上市公司股权激励管理办法》 《深圳证券交易所上市公司自律监管指南第 1 ...</li><li>学大教育：北京市通商律师事务所关于学大(厦门)教育科技集团股份有限公司2023年限制性股票激励计划首次授予第三个解除限售期、预留授予第二个解除限售期的解除限售条件成就及回购注销部分限制性股票的法律意见书（关注：回购增减持、治理激励，关键数字：25,000万元、20,000万元、6元、73元、47元）；现 本所接受学大(厦门)教育科技集团股份有限公司(“学大教育”或“公司”)的委 托，就公司2023年限制性股票激励计划(“本计划”) 相关事宜担任专项法律顾 问。</li>
+          </ul>
+        </section>
+        
+
+        <section class="section">
+          <h2>公告结构与覆盖</h2>
+          <ul>
+            <li>重点公告分类：治理激励20条、分红权益13条、其他披露13条、回购增减持8条、债券融资4条、监管风险4条。</li><li>城市分布：厦门市44条、福州市8条、龙岩市6条、漳州市3条、泉州市1条、三明市1条。</li><li>公告数量靠前公司：学大教育14条、厦门钨业5条、垒知集团5条、金牌家居3条、赛特新材3条、厦钨新能2条、恒坤新材2条、华电新能2条。</li><li>PDF 附件 63 份；PDF 原文已下载 63 份，抽取文本 60 份，正式图使用 curated JSON 精读结构化数据生成。</li>
+          </ul>
+        </section>
+        
+
+        <section class="section">
+          <h2>后续跟踪清单</h2>
+          <ul>
+            <li>分红权益类公告：跟踪股权登记日、除权除息日、现金红利金额、可转债转股价格调整和差异化分红核查意见。</li><li>回购类公告：跟踪回购比例、累计回购金额、回购用途、价格区间和后续实施进度。</li><li>担保授信类公告：跟踪被担保主体、担保余额、授信期限、反担保安排和股东会审议节点。</li><li>风险监管类公告：跟踪涉案金额、问询回复截止日、监管措施、信息披露风险和对经营结果的影响。</li>
+          </ul>
+        </section>
+        
+
+        <section class="section">
+          <h2>PDF原文与输出</h2>
+          <ul>
+            <li>原始抓取结果：v1/福建省上市公司日报v1/data/cninfo-fujian-announcements-2026-06-18.json。</li><li>PDF目录：v1/福建省上市公司日报v1/data/pdfs-2026-06-18。</li><li>抽取文本目录：v1/福建省上市公司日报v1/data/pdf-text-2026-06-18。</li><li>VR精读工作台：v1/福建省上市公司日报v1/outputs/fujian-listed-vr-workbench-2026-06-18.csv。</li><li>正式精读JSON：v1/福建省上市公司日报v1/data/curated/listed-official-2026-06-18.json。</li>
+          </ul>
+        </section>
+        
+      <div class="footer">
+        <div>内容来自公开信息整理，仅供交流参考，不构成投资建议。</div>
+        <div class="links"><a href="../../福建省上市公司日报v1/outputs/fujian-listed-company-morning-2026-06-18-publish.html">HTML</a>
+<a href="../../福建省上市公司日报v1/outputs/fujian-listed-company-morning-2026-06-18.md">Markdown</a>
+<a href="../../福建省上市公司日报v1/outputs/2026年6月18日福建上市公司早报.png">PNG</a></div>
+      </div>
+    </main>
+  </article>
+</body>
+</html>

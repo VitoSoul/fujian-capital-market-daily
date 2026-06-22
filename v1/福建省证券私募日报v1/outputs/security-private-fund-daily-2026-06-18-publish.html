@@ -1,0 +1,343 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>福建证券私募行业动态日报（2026-06-18）</title>
+  <style>
+    :root {
+      --main: #17746f;
+      --soft: #e6f5f2;
+      --ink: #172033;
+      --muted: #667085;
+      --line: #d8dee8;
+      --paper: #ffffff;
+      --wash: #e9eef5;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--wash);
+      color: var(--ink);
+      font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", Arial, sans-serif;
+    }
+    .page {
+      width: min(1242px, 100%);
+      min-height: 1720px;
+      margin: 0 auto;
+      background: #fff;
+    }
+    .topbar {
+      background: var(--main);
+      color: #fff;
+      padding: 38px 54px 30px;
+      display: grid;
+      grid-template-columns: minmax(0, 1.35fr) minmax(260px, .65fr);
+      gap: 28px;
+      align-items: end;
+    }
+    h1 {
+      margin: 0;
+      font-size: clamp(38px, 5vw, 58px);
+      line-height: 1.08;
+      letter-spacing: 0;
+    }
+    .subtitle {
+      margin-top: 16px;
+      color: #d8e3f3;
+      font-size: 22px;
+      line-height: 1.5;
+    }
+    .source {
+      text-align: right;
+      color: #d8e3f3;
+      font-size: 18px;
+      line-height: 1.55;
+    }
+    .source strong {
+      display: block;
+      color: #fff;
+      font-size: 28px;
+      margin-bottom: 4px;
+    }
+    .content {
+      padding: 22px 42px 34px;
+    }
+    .kpis {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 12px;
+      margin-bottom: 16px;
+    }
+    .kpi {
+      min-height: 96px;
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      background: var(--soft);
+      padding: 16px;
+    }
+    .num {
+      font-size: 28px;
+      line-height: 1.1;
+      font-weight: 800;
+      color: var(--main);
+      overflow-wrap: anywhere;
+    }
+    .label {
+      margin-top: 8px;
+      color: var(--muted);
+      font-size: 15px;
+      line-height: 1.45;
+    }
+    .section {
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      padding: 22px 24px;
+      margin-top: 14px;
+      background: var(--paper);
+    }
+    .section h2 {
+      margin: 0 0 14px;
+      font-size: 26px;
+      line-height: 1.2;
+      color: var(--main);
+    }
+    .case-section {
+      padding: 22px 0 0;
+      overflow: hidden;
+    }
+    .case-section h2 {
+      padding: 0 24px;
+    }
+    .case-table-wrap {
+      width: 100%;
+      overflow-x: auto;
+      border-top: 1px solid var(--line);
+    }
+    .case-table {
+      width: 100%;
+      min-width: 1060px;
+      border-collapse: collapse;
+      font-size: 14px;
+      line-height: 1.45;
+    }
+    .case-table th {
+      background: var(--main);
+      color: #fff;
+      text-align: left;
+      padding: 12px 14px;
+      font-size: 13px;
+      font-weight: 800;
+      white-space: nowrap;
+    }
+    .case-table td {
+      padding: 13px 14px;
+      border-bottom: 1px solid var(--line);
+      vertical-align: top;
+      color: #344054;
+    }
+    .date-cell {
+      white-space: nowrap;
+      color: var(--main);
+      font-weight: 800;
+    }
+    .company-cell strong {
+      display: block;
+      color: #172033;
+    }
+    .company-cell span {
+      display: block;
+      margin-top: 3px;
+      color: var(--muted);
+      font-size: 12px;
+    }
+    .case-title {
+      min-width: 280px;
+      font-weight: 700;
+      color: #172033;
+    }
+    .case-keywords {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 5px;
+      min-width: 130px;
+    }
+    .keyword-chip {
+      display: inline-flex;
+      align-items: center;
+      min-height: 24px;
+      padding: 3px 7px;
+      border-radius: 6px;
+      background: var(--soft);
+      color: var(--main);
+      font-size: 12px;
+      font-weight: 800;
+      white-space: nowrap;
+    }
+    .case-link {
+      display: inline-flex;
+      align-items: center;
+      min-height: 30px;
+      padding: 6px 9px;
+      border-radius: 6px;
+      background: var(--main);
+      color: #fff;
+      text-decoration: none;
+      font-size: 13px;
+      font-weight: 800;
+      white-space: nowrap;
+    }
+    .case-empty {
+      color: var(--muted);
+      white-space: nowrap;
+    }
+    ul {
+      margin: 0;
+      padding-left: 22px;
+      color: #344054;
+      font-size: 18px;
+      line-height: 1.75;
+    }
+    li + li { margin-top: 8px; }
+    .footer {
+      margin-top: 18px;
+      border-top: 1px solid var(--line);
+      padding-top: 18px;
+      color: var(--muted);
+      font-size: 15px;
+      line-height: 1.7;
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) auto;
+      gap: 20px;
+      align-items: center;
+    }
+    .links {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: flex-end;
+      gap: 8px;
+    }
+    .links a {
+      min-height: 36px;
+      padding: 9px 12px;
+      border: 1px solid var(--line);
+      border-radius: 6px;
+      color: var(--main);
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 14px;
+    }
+    @media (max-width: 760px) {
+      .topbar {
+        grid-template-columns: 1fr;
+        padding: 28px 24px 24px;
+      }
+      .source { text-align: left; }
+      .content { padding: 18px 16px 26px; }
+      .kpis { grid-template-columns: 1fr; }
+      .footer { grid-template-columns: 1fr; }
+      .links { justify-content: flex-start; }
+      ul { font-size: 16px; }
+      .case-section h2 { padding: 0 16px; }
+    }
+  </style>
+</head>
+<body>
+  <article class="page">
+    <header class="topbar">
+      <div>
+        <h1>福建证券私募行业动态日报</h1>
+        <div class="subtitle">统计窗口：2026-01-01 至 2026-06-18。中基协快照显示福建注册地私募基金管理人 530 家，其中证券私募管理人 224 家，年内新增证券私募 0 家；全量私募产品数量合计 3618 只，提示状态机构 288 家（54.3%）。</div>
+      </div>
+      <div class="source">
+        <strong>2026年6月18日</strong>
+        证券私募<br>
+        福建资本市场日报库
+      </div>
+    </header>
+    <main class="content">
+      <section class="kpis" aria-label="核心指标">
+        
+        <div class="kpi">
+          <div class="num">224家</div>
+          <div class="label">中基协公示福建注册地证券私募管理人</div>
+        </div>
+        
+
+        <div class="kpi">
+          <div class="num">0家</div>
+          <div class="label">2026年初以来新增证券私募管理人</div>
+        </div>
+        
+
+        <div class="kpi">
+          <div class="num">101家</div>
+          <div class="label">证券私募中存在特别提示或诚信提示的管理人</div>
+        </div>
+        
+
+        <div class="kpi">
+          <div class="num">3618只</div>
+          <div class="label">管理人公示产品数量合计</div>
+        </div>
+        
+      </section>
+      
+      
+        <section class="section">
+          <h2>今日口径结论</h2>
+          <ul>
+            <li>福建证券私募管理人城市分布：厦门市111家、福州市67家、泉州市44家、龙岩市2家。</li><li>2026年初以来新增证券私募管理人 0 家；证券私募提示状态机构 101 家。</li><li>全量私募产品数量前 5 家合计管理 385 只产品，占全省公示产品数 10.6%，产品集中度需重点关注。</li>
+          </ul>
+        </section>
+        
+
+        <section class="section">
+          <h2>年内新增证券私募管理人</h2>
+          <ul>
+            <li>2026年初以来未识别到福建注册地证券私募管理人新增登记。</li>
+          </ul>
+        </section>
+        
+
+        <section class="section">
+          <h2>产品数量靠前证券私募管理人</h2>
+          <ul>
+            <li>厦门博孚利资产管理有限公司：登记日期 2015-09-18，登记编号 P1023120，注册地 厦门市，管理产品 115 只。</li><li>厦门宁水私募基金管理有限公司：登记日期 2017-12-29，登记编号 P1066639，注册地 厦门市，管理产品 90 只。</li><li>福州高新区智领三联私募基金管理有限公司：登记日期 2016-09-22，登记编号 P1033867，注册地 福州市，管理产品 75 只。</li><li>厦门中略投资管理有限公司：登记日期 2014-04-22，登记编号 P1001038，注册地 厦门市，管理产品 44 只。</li><li>福建滚雪球投资管理有限公司：登记日期 2014-12-24，登记编号 P1005610，注册地 福州市，管理产品 36 只。</li><li>厦门市乾行资产管理有限公司：登记日期 2015-09-02，登记编号 P1022255，注册地 厦门市，管理产品 35 只。</li><li>晋江泉智私募基金管理有限公司：登记日期 2022-09-06，登记编号 P1073981，注册地 泉州市，管理产品 35 只。</li><li>晋江润熙私募基金管理有限公司：登记日期 2020-05-09，登记编号 P1070872，注册地 泉州市，管理产品 34 只。</li><li>厦门熙典私募基金管理有限公司：登记日期 2021-07-23，登记编号 P1072232，注册地 厦门市，管理产品 32 只。</li><li>易持（厦门）私募基金管理有限公司：登记日期 2020-08-03，登记编号 P1071165，注册地 厦门市，管理产品 27 只。</li>
+          </ul>
+        </section>
+        
+
+        <section class="section">
+          <h2>分布与来源</h2>
+          <ul>
+            <li>城市分布：厦门市315家、福州市138家、泉州市67家、龙岩市6家、漳州市3家、宁德市1家。</li><li>管理类型分布：私募股权、创业投资基金管理人305家、私募证券投资基金管理人224家、其他私募投资基金管理人1家。</li><li>原始抓取结果：v1/福建省证券私募日报v1/data/amac-fujian-private-managers-2026-06-18.json。</li><li>动态加工结果：v1/福建省证券私募日报v1/data/amac-fujian-private-dynamic-2026-06-18.json。</li><li>数据来源：中国证券投资基金业协会 私募基金管理人分类查询公示。</li>
+          </ul>
+        </section>
+        
+
+        <section class="section">
+          <h2>提示状态观察</h2>
+          <ul>
+            <li>厦门博孚利资产管理有限公司：产品 115 只，注册地 厦门市，提示状态需结合协会详情页复核。</li><li>福州高新区智领三联私募基金管理有限公司：产品 75 只，注册地 福州市，提示状态需结合协会详情页复核。</li><li>盈科创新资产管理有限公司：产品 61 只，注册地 福州市，提示状态需结合协会详情页复核。</li><li>晋江润熙私募基金管理有限公司：产品 34 只，注册地 泉州市，提示状态需结合协会详情页复核。</li><li>厦门清创华悦私募基金管理有限公司：产品 32 只，注册地 厦门市，提示状态需结合协会详情页复核。</li><li>福建省创新创业投资管理有限公司：产品 29 只，注册地 福州市，提示状态需结合协会详情页复核。</li><li>厦门纵横金鼎私募基金管理有限公司：产品 29 只，注册地 厦门市，提示状态需结合协会详情页复核。</li><li>泉州市创业投资有限责任公司：产品 26 只，注册地 泉州市，提示状态需结合协会详情页复核。</li>
+          </ul>
+        </section>
+        
+
+        <section class="section">
+          <h2>后续跟踪清单</h2>
+          <ul>
+            <li>对产品数量靠前且带提示状态的管理人，优先复核协会详情页、产品备案变化和办公地信息。</li><li>已预留协会已注销管理人和私募基金产品备案接口字段；接口稳定后可补充退出/注销清单、托管券商和基金编号。</li>
+          </ul>
+        </section>
+        
+      <div class="footer">
+        <div>内容来自公开信息整理，仅供交流参考，不构成投资建议。</div>
+        <div class="links"><a href="../../福建省证券私募日报v1/outputs/security-private-fund-daily-2026-06-18-publish.html">HTML</a>
+<a href="../../福建省证券私募日报v1/outputs/security-private-fund-daily-2026-06-18.md">Markdown</a>
+<a href="../../福建省证券私募日报v1/outputs/2026年6月18日福建证券私募行业动态日报.png">PNG</a></div>
+      </div>
+    </main>
+  </article>
+</body>
+</html>
